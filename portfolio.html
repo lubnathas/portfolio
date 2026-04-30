@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Joseph Davis</title>
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@700,600,500,400&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body class="portfolio-page">
+    
+    <!-- Arrival Transition Overlay (fades out as page loads) -->
+    <div id="page-arrival-overlay"></div>
+
+    <main class="portfolio-main">
+        <div class="portfolio-container">
+            <div class="portfolio-header">
+                <span class="portfolio-label">/ Updated April 2026</span>
+                <h2 class="portfolio-title">Portfolio <span class="highlight">Work</span></h2>
+                <p class="portfolio-subtext">A selection of my best work across various disciplines and industries.</p>
+            </div>
+            <div class="portfolio-tabs">
+                <button class="nav-tab active">All</button>
+                <button class="nav-tab">1. Web Design</button>
+                <button class="nav-tab">2. Graphic Design</button>
+                <button class="nav-tab">3. Video / Motion</button>
+            </div>
+
+            <!-- Video Sub-Options (Hidden by default) -->
+            <div class="video-sub-tabs" id="video-sub-tabs">
+                <button class="sub-tab" data-filter="wedding">Wedding</button>
+                <button class="sub-tab" data-filter="economical">Economical</button>
+                <button class="sub-tab" data-filter="social">Social Content</button>
+            </div>
+
+            <!-- Project Cards Grid goes here later -->
+            <div class="portfolio-grid"></div>
+        </div>
+    </main>
+
+    <!-- Floating Navigation Pill (Portfolio Context) -->
+    <nav class="portfolio-floating-nav">
+        <a href="index.html" class="nav-item home-link"><i class='bx bx-left-arrow-alt'></i> Home</a>
+        <div class="nav-divider"></div>
+        <button class="nav-item active">All</button>
+        <button class="nav-item">Web Design</button>
+        <button class="nav-item">Graphic Design</button>
+        <button class="nav-item">Video / Motion</button>
+        <div class="nav-glider"></div>
+    </nav>
+    <script src="portfolio.js"></script>
+</body>
+</html>

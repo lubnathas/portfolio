@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joseph Davis - Designer & Founder</title>
+    <!-- Fonts -->
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@700,600,500,400&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <!-- GSAP for premium animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <!-- Intro Loader Screen -->
+    <div id="intro-loader">
+        <div class="intro-noise"></div>
+        <div class="intro-bg-motion"></div>
+        <div class="intro-text-container">
+            <span id="intro-text"></span>
+        </div>
+    </div>
+    <div class="bg-patterns">
+        <div class="shape hexagon shape-1"></div>
+        <div class="shape pentagon shape-2"></div>
+        <div class="shape hexagon shape-3"></div>
+        <div class="shape pentagon shape-4"></div>
+    </div>
+    <main class="hero">
+        <div class="hero-left">
+            <span class="subtitle">Award Winning Creative Leader</span>
+            <h1 class="main-title">JOSEPH</h1>
+        </div>
+        
+        <div class="hero-center">
+            <div class="portrait-card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="joseph davis.jpeg" alt="Joseph Davis" class="portrait">
+                    </div>
+                    <div class="card-back">
+    <div class="video-placeholder">
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="love.mp4" type="video/mp4">
+        </video>
+        <div class="video-blur-overlay"></div>
+        <div class="video-options">
+            <button class="video-option" data-video="wedding.mp4">Wedding</button>
+            <button class="video-option" data-video="economical.mp4">Economical</button>
+            <button class="video-option" data-video="social_media.mp4">Social Media</button>
+        </div>
+    </div>
+    <div class="back-content">
+                            <h3 class="back-name">JOSEPH DAVIS</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-right">
+            <span class="subtitle">Designer & Founder</span>
+            <h1 class="main-title">DAVIS</h1>
+            <span class="location">London, UK – GMT +0:00</span>
+        </div>
+    </main>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="services-header-full">
+            <div class="services-content">
+                <span class="section-label">/ Services, Skills, Abilities</span>
+                <h2 class="section-title">What I do <span class="highlight">best?</span></h2>
+                <p class="section-desc">I lead brands, teams, and projects – creating design, web, video, and marketing<br class="desktop-break"> solutions that help businesses grow and make a real impact.</p>
+            </div>
+        </div>
+
+        <div class="cards-stack-wrapper">
+            <!-- 01. Web Design -->
+            <!-- 01. Product Design (Was 02) -->
+            <div class="stack-row" style="--index: 1;">
+                <div class="scrolling-card">
+                    <span class="card-label">MVP Go-to-market</span>
+                    <h3 class="card-title">01. Product Design</h3>
+                    <p class="card-description">I build ideas from concept to GTM and scale them into real products. I focus on scope, flows, and aligning features with what users actually need.</p>
+                    <ul class="card-bullets">
+                        <li>MVP Design</li>
+                        <li>Pitch Decks</li>
+                        <li>Brand Identity</li>
+                        <li>Product Positioning</li>
+                        <li>Marketing Collateral</li>
+                        <li>Investor Presentations</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 02. Graphic Design (Was 04) -->
+            <div class="stack-row" style="--index: 2;">
+                <div class="scrolling-card">
+                    <span class="card-label">Brand Defining</span>
+                    <h3 class="card-title">02. Graphic Design</h3>
+                    <p class="card-description">Highly skilled in creating digital visuals, banners, ads, and posts to deliver clear messaging and engage.</p>
+                    <ul class="card-bullets">
+                        <li>Adobe Creative Suite</li>
+                        <li>Figma, FigJam, Canva</li>
+                        <li>Branding & Visual Identity</li>
+                        <li>Marketing materials</li>
+                        <li>Social media visuals</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 03. Visual Design (Was 05) -->
+            <div class="stack-row" style="--index: 3;">
+                <div class="scrolling-card">
+                    <span class="card-label">Detail Driven + AI</span>
+                    <h3 class="card-title">03. Visual Design</h3>
+                    <p class="card-description">You name it, I do it. Compelling digital visuals that combine aesthetics with clear communication.</p>
+                    <ul class="card-bullets">
+                        <li>Adobe Photoshop, Illustrator</li>
+                        <li>Midjourney, Leonardo, Dall-E</li>
+                        <li>GPT, Gemini</li>
+                        <li>Runway, Pika, Sora</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 04. Video Editing (Was 06) -->
+            <div class="stack-row" style="--index: 4;">
+                <div class="scrolling-card">
+                    <span class="card-label">Motion with Purpose</span>
+                    <h3 class="card-title">04. Video Editing</h3>
+                    <p class="card-description">Expert in video storytelling, explainers, cinematic and promotional content to boost brand presence.</p>
+                    <ul class="card-bullets">
+                        <li>Adobe After Effects, Premiere</li>
+                        <li>Promotional videos</li>
+                        <li>Color correction / Grading</li>
+                        <li>Motion Graphics</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 05. Digital Marketing (Was 07) -->
+            <div class="stack-row" style="--index: 5;">
+                <div class="scrolling-card">
+                    <span class="card-label">Data Backed Decisions</span>
+                    <h3 class="card-title">05. Digital Marketing</h3>
+                    <p class="card-description">I plan and implement campaigns that deliver and road-map. Strategy and project road-mapping.</p>
+                    <ul class="card-bullets">
+                        <li>Performance tracking</li>
+                        <li>Growth hacking</li>
+                        <li>Lead generation</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 06. Social Media Marketing (Was 08) -->
+            <div class="stack-row" style="--index: 6;">
+                <div class="scrolling-card">
+                    <span class="card-label">Audience Growing</span>
+                    <h3 class="card-title">06. Social Media Marketing</h3>
+                    <p class="card-description">I have grown many channels I managed to big numbers, designing engagement strategies.</p>
+                    <ul class="card-bullets">
+                        <li>Content planning</li>
+                        <li>Campaign creation</li>
+                        <li>Social analytics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section Inner Flow -->
+    <section class="about-me">
+        <div class="about-container">
+            <div class="about-left">
+                <span class="about-label">/ About Me</span>
+                <h2 class="about-title"><span class="highlight">Creative</span> at the Core</h2>
+                <p class="about-sub">Designer. Marketer. Founder. Problem-solver.</p>
+                <div class="about-bio">
+                    <p>With 4 years of experience, I bridge my creativity and my ability to adapt quickly, solve problems across departments, and produce work that strengthens brands, drive revenue growth and when given a chance, support teams through leadership.</p>
+                    <p>My impact is incomparable.</p>
+                </div>
+
+                <div class="about-actions">
+                    <a href="#" class="btn-primary"><i class='bx bxs-calendar'></i> Schedule a call</a>
+                    <a href="#" class="btn-secondary">Copy email</a>
+                    <a href="#" class="btn-secondary">Download CV</a>
+                </div>
+
+                <div class="about-trust">
+                    <div class="stars">
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                    </div>
+                    <p>Trusted by over 130+ clients</p>
+                </div>
+
+                <div class="about-socials">
+                    <a href="https://www.youtube.com/@_heddwch_371/videos" target="_blank" rel="noopener noreferrer"><i class='bx bxl-instagram'></i></a>
+                    <a href="https://www.youtube.com/@_heddwch_371/videos" target="_blank" rel="noopener noreferrer"><i class='bx bxl-youtube'></i></a>
+                    <a href="https://www.linkedin.com/in/joseph-davis-314150246/" target="_blank" rel="noopener noreferrer"><i class='bx bxl-linkedin'></i></a>
+                </div>
+            </div>
+
+            <div class="about-right">
+                <div class="side-hover-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <img src="joseph davis.jpeg" alt="Joseph Davis">
+                        </div>
+                        <div class="card-back">
+                            <video autoplay muted loop playsinline class="bg-video">
+                                <source src="love.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-overlay"></div>
+                            <div class="video-text">
+                                <h3>JOSEPH DAVIS</h3>
+                                <span>Designer & Founder</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Typography Scroll Reveal Continuation -->
+    <div class="scroll-reveal-container">
+        <p class="reveal-paragraph">I work with founders, product teams, companies and&nbsp;brands based on strategy and innovation. I set one&nbsp;goal, cut noise, and move. When the job is done, the&nbsp;result is live and measured, not just designed.</p>
+    </div>
+
+    <!-- Full Portfolio CTA Section -->
+    <section class="full-portfolio-slide">
+        <!-- Made clickable to trigger transition -->
+        <div class="portfolio-cta-card" onclick="startPortfolioTransition(event)" style="cursor: pointer;">
+            <div class="leaf-left"></div>
+            <div class="cta-content">
+                <span class="cta-subtitle">Click here to see my</span>
+                <h2 class="cta-title">Complete Portfolio</h2>
+                <p class="cta-date">Updated portfolio showcase, as of April 2026.</p>
+            </div>
+            <div class="leaf-right"></div>
+        </div>
+    </section>
+    <!-- Work Experience Section -->
+    <section class="work-experience">
+        <div class="experience-container">
+            <div class="experience-header">
+                <div class="experience-title-area">
+                    <span class="career-label">/ Career</span>
+                    <h2 class="experience-title">Work <span class="highlight">Experience</span></h2>
+                    <p class="experience-subtext">My impact over the years.</p>
+                </div>
+                <div class="experience-action">
+                    <a href="#" class="btn-cv">Download CV</a>
+                </div>
+            </div>
+
+            <div class="experience-list">
+                <div class="experience-item">
+                    <div class="experience-info">
+                        <h3 class="job-role">Post Production Manager</h3>
+                        <p class="company-name">Silhouette UK, London</p>
+                    </div>
+                    <div class="experience-date">2021 – Current</div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-info">
+                        <h3 class="job-role">Founder</h3>
+                        <p class="company-name">Elenza Productions, London & India</p>
+                    </div>
+                    <div class="experience-date">2023 – Current</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="reviews">
+        <div class="testimonials-container">
+            <div class="testimonials-header">
+                <span class="testimonials-label">/ Community Trust – Testimonials</span>
+                <h2 class="testimonials-title">What <span class="highlight">people</span> say</h2>
+                <p class="testimonials-subtext">A few thoughts from people who have experienced the value of working together.</p>
+            </div>
+
+            <div class="testimonial-grid">
+                <!-- Card 1: Wedding Client -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                    </div>
+                    <p class="review-text">"From the beginning, the team understood exactly what we wanted and guided us throughout the entire process. Everything was handled professionally, and the final result felt like reliving every moment again."</p>
+                    <div class="reviewer-info">
+                        <h4 class="reviewer-name">Client</h4>
+                        <p class="reviewer-role">Wedding Client</p>
+                        <p class="review-date">Recent</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Runa Khatun -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                    </div>
+                    <p class="review-text">"A massive thank you to Silhouette for capturing our special day. Thank you for your hard work and patience and for making our big day special. I love the quality of my wedding film."</p>
+                    <div class="reviewer-info">
+                        <h4 class="reviewer-name">Runa Khatun</h4>
+                        <p class="reviewer-role">Client</p>
+                        <p class="review-date">2 months ago</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Tahmina Islam -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                    </div>
+                    <p class="review-text">"Everything from start to finish was handled professionally. The team made everything simple and stress-free. The final video was emotional and beautifully done."</p>
+                    <div class="reviewer-info">
+                        <h4 class="reviewer-name">Tahmina Islam</h4>
+                        <p class="reviewer-role">Client</p>
+                        <p class="review-date">Recent</p>
+                    </div>
+                </div>
+
+                <!-- Card 4: Kalido Team -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                        <i class='bx bxs-star'></i>
+                    </div>
+                    <p class="review-text">"Working with Joseph was a great experience. As a cinematographer, he brought strong visual storytelling, but what stood out was his understanding of marketing and audience engagement. The content he created didn’t just look good — it performed and helped elevate our brand. Professional, creative, and reliable throughout the process."</p>
+                    <div class="reviewer-info">
+                        <h4 class="reviewer-name">Kalido Team</h4>
+                        <p class="reviewer-role">Client</p>
+                        <p class="review-date">Recent</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="faq-container">
+            <span class="faq-label">/ Common questions and Answers</span>
+            <h2 class="faq-title">Frequently Asked <span class="highlight">Questions</span></h2>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How do you ensure high-quality work?</span>
+                        <i class='bx bx-plus'></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>I maintain high standards by following a rigorous process that includes thorough research, constant iteration, and attention to every detail. Quality is never an accident; it's the result of intelligent effort.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What industries and clients have you worked with?</span>
+                        <i class='bx bx-plus'></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>I've collaborated with a diverse range of clients — from startups to established brands — delivering design, web, video, and marketing solutions they trust.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do you work independently or as part of a team?</span>
+                        <i class='bx bx-plus'></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>I am comfortable in both environments. I can take full ownership of projects independently or collaborate seamlessly within a larger team structure, depending on the project's needs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What makes you a good team player?</span>
+                        <i class='bx bx-plus'></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Clear communication, reliability, and a focus on collective goals. I believe in supporting my colleagues and contributing to a positive, productive work culture.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How do you approach client feedback?</span>
+                        <i class='bx bx-plus'></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>I view feedback as a vital part of the creative process. I listen actively, seek to understand the underlying goals, and iterate until the solution perfectly aligns with the vision.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Have you handled large or complex projects?</span>
+                        <i class='bx bx-plus'></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, I have extensive experience managing complex projects from initial concept through to final delivery, ensuring all moving parts work together harmoniously.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Why do clients trust you?</span>
+                        <i class='bx bx-plus'></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Clients trust me because of my consistency, transparency, and proven track record of delivering results that exceed expectations while meeting deadlines.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>If you build agency, why apply for an in-house role?</span>
+                        <i class='bx bx-plus'></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>I am looking for the opportunity to focus deeply on a single brand's growth and evolution, bringing the diverse expertise I've gained into a dedicated team environment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="contact-container">
+            <!-- Left Side: Form -->
+            <div class="contact-left">
+                <span class="contact-label">/ Contact Information</span>
+                <h2 class="contact-title">Let’s get <span class="highlight">started</span></h2>
+                <h3 class="contact-subtitle">How can I help?</h3>
+                <p class="contact-desc">I would love to hear more about your project or company.</p>
+
+                <form class="contact-form" action="mailto:Josephdavis7890@gmail.com" method="post" enctype="text/plain">
+                    <div class="form-group">
+                        <label>Your Full Name *</label>
+                        <input type="text" name="Name" placeholder="John Smith *" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Your Role *</label>
+                        <input type="text" name="Role" placeholder="Founder, Recruiter, Freelancer, etc. *" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Your E-mail Address *</label>
+                        <input type="email" name="Email" placeholder="mail@example.com *" required>
+                    </div>
+                    <div class="form-group radio-group-container">
+                        <label>Your status? *</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="status" value="project" required> I have a project
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="status" value="recruiter" required> I am a recruiter
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>More info *</label>
+                        <textarea name="Message" placeholder="What's this about? Project, hiring, or opportunity? *" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Submit <i class='bx bx-right-arrow-alt'></i></button>
+                </form>
+            </div>
+
+            <!-- Right Side: Profile Card -->
+            <div class="contact-right">
+                <div class="profile-card">
+                    <div class="badge">
+                        <i class='bx bxs-award'></i>
+                        <span>Top Rated<br>Designer</span>
+                    </div>
+                    <img src="joseph davis.jpeg" alt="Joseph Davis">
+                    <div class="card-bottom-gradient"></div>
+                    <div class="card-text-overlay">
+                        <p>If the work above fits what you need, send me a note. Share the goal, a link, budget range, and when you want to start. I'll reply with the next step.</p>
+                        <span class="signature">Joseph Davis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <div class="footer-container">
+            <div class="footer-watermark">Joseph Davis</div>
+            
+            <div class="marquee-container">
+                <h2 class="footer-heading" id="p3h8kf">Let’s work together ✱ Let’s work together ✱ Let’s work together ✱ Let’s work together ✱ Let’s work together ✱ Let’s work together ✱</h2>
+            </div>
+            <div class="footer-contact">
+                <p><i class='bx bxs-envelope'></i> Josephdavis7890@gmail.com</p>
+                <p><i class='bx bxs-phone'></i> 07818 186053</p>
+            </div>
+            <div class="footer-bottom">
+                <span class="footer-year" id="q7w1la">2026</span>
+                <span class="footer-rights" id="m8c2xo">All rights reserved.</span>
+                <a href="https://www.instagram.com/intellex.web" target="_blank" class="footer-dev-link">
+                    <i class='bx bxl-instagram'></i> Meet the Developers
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Floating Nav -->
+    <nav class="bottom-nav">
+        <a href="#" class="nav-item home-icon"><i class='bx bxs-home' ></i></a>
+        <a href="#" class="nav-item">Skills</a>
+        <a href="#" class="nav-item">About</a>
+        <a href="#" class="nav-item">Portfolio <i class='bx bx-chevron-right'></i></a>
+        <a href="#reviews" class="nav-item">Reviews</a>
+        <a href="#" class="nav-btn">Contact me</a>
+    </nav>
+    <!-- Page Transition Departure Overlay -->
+    <div id="page-departure-overlay">
+        <div class="departure-content">
+            <div class="eyes-container">
+                <div class="eye">
+                    <div class="pupil"></div>
+                </div>
+                <div class="eye">
+                    <div class="pupil"></div>
+                </div>
+            </div>
+            <h2 class="departure-text">Welcome to my world!</h2>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
